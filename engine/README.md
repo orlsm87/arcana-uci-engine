@@ -1,4 +1,4 @@
-# ArcanaUCI for macOS — build 25
+# ArcanaUCI for macOS — build 26
 
 Standalone Stockfish derivative, GPLv3. See Copying.txt, AUTHORS and
 src/ArcanaUCI-NOTICE.txt for modifications, network provenance and credits.

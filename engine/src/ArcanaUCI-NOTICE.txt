@@ -1,4 +1,4 @@
-Arcana UCI 1.1 · Mac · Studio build 25
+Arcana UCI 1.1 · Mac · Studio builds 25 and 26
 Modified Stockfish engine (2026-12-29).
 Copyright (C) 2004-2026 The Stockfish developers (see AUTHORS).
 Arcana modifications by Arcana Team include engine identification, notation,

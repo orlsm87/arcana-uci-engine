@@ -22,3 +22,9 @@ legal="$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Resources/ArcanaUCI-Licenses"
 mkdir -p "$legal"
 install -m 644 ../AUTHORS ../Copying.txt NNUE-CC0.txt ArcanaUCI-NOTICE.txt "$legal/"
 install -m 644 incbin/UNLICENCE "$legal/incbin-UNLICENCE"
+# install can propagate quarantine from downloaded license texts (ITMS-91109).
+for notice in "$legal"/{AUTHORS,Copying.txt,NNUE-CC0.txt,ArcanaUCI-NOTICE.txt,incbin-UNLICENCE}; do
+  if /usr/bin/xattr -p com.apple.quarantine "$notice" >/dev/null 2>&1; then
+    /usr/bin/xattr -d com.apple.quarantine "$notice"
+  fi
+done
